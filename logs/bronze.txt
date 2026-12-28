@@ -1,0 +1,32 @@
+batch=1 rows=8968 total=8968
+batch=2 rows=9119 total=18087
+batch=3 rows=9059 total=27146
+batch=4 rows=9114 total=36260
+batch=5 rows=9305 total=45565
+batch=6 rows=9288 total=54853
+batch=7 rows=9178 total=64031
+batch=8 rows=9063 total=73094
+batch=9 rows=9109 total=82203
+batch=10 rows=9310 total=91513
+batch=11 rows=9220 total=100733
+batch=12 rows=9123 total=109856
+batch=13 rows=9033 total=118889
+batch=14 rows=9107 total=127996
+batch=15 rows=9071 total=137067
+batch=16 rows=9474 total=146541
+batch=17 rows=8885 total=155426
+batch=18 rows=8895 total=164321
+batch=19 rows=9135 total=173456
+batch=20 rows=9202 total=182658
+batch=21 rows=8819 total=191477
+batch=22 rows=8973 total=200450
+batch=23 rows=8817 total=209267
+batch=24 rows=8876 total=218143
+batch=25 rows=8940 total=227083
+batch=26 rows=2305 total=229388
+{"table": "bronze.vacancies", "rows": 229388, "columns": ["source", "vacancy_id", "status", "snapshot_date", "published_at", "area", "employer_id", "employer_inn", "employer_ogrn", "employer_name", "name", "role", "sphere", "salary_from", "salary_to", "currency", "gross", "experience", "schedule", "employment", "key_skills", "description", "url"], "source_bytes": 847619384, "snapshot": 8231082325107831223, "location": "s3://hh-hw6/warehouse/bronze/vacancies"}
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+Spark staging from Iceberg complete

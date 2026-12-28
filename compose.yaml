@@ -1,0 +1,13 @@
+services:
+  rustfs:
+    image: rustfs/rustfs:1.0.0-alpha.89
+    container_name: hw6-csharp-rustfs
+    command: ["/data"]
+    ports:
+      - "127.0.0.1:29000:9000"
+    env_file: runtime/rustfs.env
+    volumes:
+      - hw6-data:/data
+volumes:
+  hw6-data:
+    name: hw6-csharp-rustfs-data

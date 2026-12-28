@@ -1,0 +1,11 @@
+rank,skill_1,skill_2,vacancy_count,salary_count,median_salary
+1,c#,sql,1265,375,120000.0
+2,.net framework,c#,1200,321,150000.0
+3,c#,git,1131,353,139200.0
+4,c#,postgresql,1091,281,176610.0
+5,asp.net,c#,1043,271,155000.0
+6,c#,ms sql,831,248,150000.0
+7,.net core,c#,708,174,188525.0
+8,c#,javascript,657,206,116553.9
+9,c#,ооп,655,170,115000.0
+10,c#,entity framework,520,151,165000.0

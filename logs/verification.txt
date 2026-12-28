@@ -1,0 +1,25 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+size=1: top-10 matches DuckDB by key, frequency, salary count and median
+size=2: top-10 matches DuckDB by key, frequency, salary count and median
+size=3: top-10 matches DuckDB by key, frequency, salary count and median
+Read by tag hw3=8191891992233077597; current=3301616515507085935; both 264178 rows
+Silver partition spec: [
+  1000: published_month: month(5)
+]
+Silver partitions:
+{"partition": {"published_month": 653}, "spec_id": 1, "record_count": 315, "file_count": 1, "total_data_file_size_in_bytes": 288398, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+{"partition": {"published_month": 654}, "spec_id": 1, "record_count": 676, "file_count": 1, "total_data_file_size_in_bytes": 561389, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+{"partition": {"published_month": 652}, "spec_id": 1, "record_count": 403, "file_count": 1, "total_data_file_size_in_bytes": 380030, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+{"partition": {"published_month": 655}, "spec_id": 1, "record_count": 1133, "file_count": 1, "total_data_file_size_in_bytes": 962556, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+{"partition": {"published_month": 650}, "spec_id": 1, "record_count": 1042, "file_count": 1, "total_data_file_size_in_bytes": 854147, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+{"partition": {"published_month": 649}, "spec_id": 1, "record_count": 780, "file_count": 1, "total_data_file_size_in_bytes": 624234, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+{"partition": {"published_month": 647}, "spec_id": 1, "record_count": 377, "file_count": 1, "total_data_file_size_in_bytes": 353801, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+{"partition": {"published_month": 648}, "spec_id": 1, "record_count": 327, "file_count": 1, "total_data_file_size_in_bytes": 284592, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+{"partition": {"published_month": 656}, "spec_id": 1, "record_count": 748, "file_count": 1, "total_data_file_size_in_bytes": 672339, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+{"partition": {"published_month": 651}, "spec_id": 1, "record_count": 275, "file_count": 1, "total_data_file_size_in_bytes": 268538, "position_delete_record_count": 0, "position_delete_file_count": 0, "equality_delete_record_count": 0, "equality_delete_file_count": 0, "last_updated_at": "2026-12-18 21:33:01.871000", "last_updated_snapshot_id": 4089268489182402249}
+S3 bronze: objects=105, bytes=197281579
+S3 silver: objects=15, bytes=5274746
+S3 gold: objects=12, bytes=1927416
